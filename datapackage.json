@@ -1,0 +1,425 @@
+{
+  "name": "film-plots",
+  "title": "Plots of 11,000 Notable Films from Wikipedia",
+  "description": "Introduction and plot of 11,179 films as plain text, taken from English Wikipedia and linked to the exact version of each article. Made for search, recommendation and text analysis.",
+  "keywords": [
+    "film plots",
+    "movie plot dataset",
+    "plot summaries",
+    "wikipedia film text",
+    "movie synopsis csv",
+    "text analysis"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "English Wikipedia",
+      "path": "https://en.wikipedia.org/"
+    }
+  ],
+  "status": "structured",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-25"
+  },
+  "resources": [
+    {
+      "name": "plots-1960s",
+      "path": "data/film-plots-1960s.csv",
+      "title": "Film plots, 1960s",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "introduction",
+            "type": "string",
+            "description": "Opening section of the English Wikipedia article, as plain text."
+          },
+          {
+            "name": "plot",
+            "type": "string",
+            "description": "Plot section of the article, as plain text on one line. Contains spoilers. Blank where the article has none."
+          },
+          {
+            "name": "wikipedia_title",
+            "type": "string",
+            "description": "Title of the Wikipedia article."
+          },
+          {
+            "name": "wikipedia_revision_url",
+            "type": "string",
+            "description": "Link to the exact version of the article the text comes from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "plots-1970s",
+      "path": "data/film-plots-1970s.csv",
+      "title": "Film plots, 1970s",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "introduction",
+            "type": "string",
+            "description": "Opening section of the English Wikipedia article, as plain text."
+          },
+          {
+            "name": "plot",
+            "type": "string",
+            "description": "Plot section of the article, as plain text on one line. Contains spoilers. Blank where the article has none."
+          },
+          {
+            "name": "wikipedia_title",
+            "type": "string",
+            "description": "Title of the Wikipedia article."
+          },
+          {
+            "name": "wikipedia_revision_url",
+            "type": "string",
+            "description": "Link to the exact version of the article the text comes from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "plots-1980s",
+      "path": "data/film-plots-1980s.csv",
+      "title": "Film plots, 1980s",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "introduction",
+            "type": "string",
+            "description": "Opening section of the English Wikipedia article, as plain text."
+          },
+          {
+            "name": "plot",
+            "type": "string",
+            "description": "Plot section of the article, as plain text on one line. Contains spoilers. Blank where the article has none."
+          },
+          {
+            "name": "wikipedia_title",
+            "type": "string",
+            "description": "Title of the Wikipedia article."
+          },
+          {
+            "name": "wikipedia_revision_url",
+            "type": "string",
+            "description": "Link to the exact version of the article the text comes from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "plots-1990s",
+      "path": "data/film-plots-1990s.csv",
+      "title": "Film plots, 1990s",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "introduction",
+            "type": "string",
+            "description": "Opening section of the English Wikipedia article, as plain text."
+          },
+          {
+            "name": "plot",
+            "type": "string",
+            "description": "Plot section of the article, as plain text on one line. Contains spoilers. Blank where the article has none."
+          },
+          {
+            "name": "wikipedia_title",
+            "type": "string",
+            "description": "Title of the Wikipedia article."
+          },
+          {
+            "name": "wikipedia_revision_url",
+            "type": "string",
+            "description": "Link to the exact version of the article the text comes from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "plots-2000s",
+      "path": "data/film-plots-2000s.csv",
+      "title": "Film plots, 2000s",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "introduction",
+            "type": "string",
+            "description": "Opening section of the English Wikipedia article, as plain text."
+          },
+          {
+            "name": "plot",
+            "type": "string",
+            "description": "Plot section of the article, as plain text on one line. Contains spoilers. Blank where the article has none."
+          },
+          {
+            "name": "wikipedia_title",
+            "type": "string",
+            "description": "Title of the Wikipedia article."
+          },
+          {
+            "name": "wikipedia_revision_url",
+            "type": "string",
+            "description": "Link to the exact version of the article the text comes from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "plots-2010s",
+      "path": "data/film-plots-2010s.csv",
+      "title": "Film plots, 2010s",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "introduction",
+            "type": "string",
+            "description": "Opening section of the English Wikipedia article, as plain text."
+          },
+          {
+            "name": "plot",
+            "type": "string",
+            "description": "Plot section of the article, as plain text on one line. Contains spoilers. Blank where the article has none."
+          },
+          {
+            "name": "wikipedia_title",
+            "type": "string",
+            "description": "Title of the Wikipedia article."
+          },
+          {
+            "name": "wikipedia_revision_url",
+            "type": "string",
+            "description": "Link to the exact version of the article the text comes from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "plots-2020s",
+      "path": "data/film-plots-2020s.csv",
+      "title": "Film plots, 2020s",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "introduction",
+            "type": "string",
+            "description": "Opening section of the English Wikipedia article, as plain text."
+          },
+          {
+            "name": "plot",
+            "type": "string",
+            "description": "Plot section of the article, as plain text on one line. Contains spoilers. Blank where the article has none."
+          },
+          {
+            "name": "wikipedia_title",
+            "type": "string",
+            "description": "Title of the Wikipedia article."
+          },
+          {
+            "name": "wikipedia_revision_url",
+            "type": "string",
+            "description": "Link to the exact version of the article the text comes from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "plots-before-1960",
+      "path": "data/film-plots-before-1960.csv",
+      "title": "Film plots, before 1960",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "introduction",
+            "type": "string",
+            "description": "Opening section of the English Wikipedia article, as plain text."
+          },
+          {
+            "name": "plot",
+            "type": "string",
+            "description": "Plot section of the article, as plain text on one line. Contains spoilers. Blank where the article has none."
+          },
+          {
+            "name": "wikipedia_title",
+            "type": "string",
+            "description": "Title of the Wikipedia article."
+          },
+          {
+            "name": "wikipedia_revision_url",
+            "type": "string",
+            "description": "Link to the exact version of the article the text comes from."
+          }
+        ]
+      }
+    }
+  ]
+}
